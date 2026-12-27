@@ -1,5 +1,11 @@
 # Tik Tak Platform
 
+## Preview
+
+[![Game mode picker for computer, local, and online play](screenshots/preview.jpg)](screenshots/preview.jpg)
+
+This local screenshot shows the web client before a match. Online play and the AI service were not exercised.
+
 Scalable pnpm workspace monorepo for a React board-game frontend, Cloudflare Workers AI API, shared game engine, and future realtime multiplayer server.
 
 ## Structure
@@ -47,6 +53,12 @@ Run the realtime server for online friend mode:
 pnpm dev:realtime
 ```
 
+Or run the realtime server with Docker Compose:
+
+```bash
+docker compose up --build realtime-server
+```
+
 The web app proxies `/api/*` to the Worker at `http://localhost:8787`.
 Online friend mode connects to Socket.IO at `http://localhost:4000`.
 
@@ -54,6 +66,12 @@ Optional web environment:
 
 ```bash
 cp apps/web/.env.example apps/web/.env
+```
+
+Both the Worker AI API and realtime server read allowed frontend origins from `CLIENT_ORIGIN`. Use a comma-separated value when more than one frontend should be allowed:
+
+```txt
+CLIENT_ORIGIN=https://tik-tak.pages.dev,http://localhost:5173
 ```
 
 ## AI Endpoint
