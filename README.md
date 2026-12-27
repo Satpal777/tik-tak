@@ -1,5 +1,11 @@
 # Tik Tak Platform
 
+## Preview
+
+[![Game mode picker for computer, local, and online play](screenshots/preview.jpg)](screenshots/preview.jpg)
+
+This local screenshot shows the web client before a match. Online play and the AI service were not exercised.
+
 Scalable pnpm workspace monorepo for a React board-game frontend, Cloudflare Workers AI API, shared game engine, and future realtime multiplayer server.
 
 ## Structure
