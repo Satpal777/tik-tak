@@ -13,11 +13,11 @@
   "dependencies": {
     "@tik-tak/game-engine": "workspace:*",
     "@tik-tak/types": "workspace:*",
-    "socket.io": "^4.8.1"
+    "socket.io": "^4.8.4"
   },
   "devDependencies": {
-    "@types/node": "^22.10.7",
-    "tsx": "^4.19.2",
-    "typescript": "~5.8.3"
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3"
   }
 }
